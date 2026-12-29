@@ -10,8 +10,8 @@
 Vector Gaming 2027 - top gaming software, boosters and performance tools - 2027 edition.
 
 ## Repositories
-- [Vector-Counter-Strike-2-2027](https://github.com/Vector-Gaming-2027/Vector-Counter-Strike-2-2027)
-- [Vector-EA-Sports-FC-2027](https://github.com/Vector-Gaming-2027/Vector-EA-Sports-FC-2027)
+- [Vector-Forza-Horizon-5-2027](https://github.com/Vector-Gaming-2027/Vector-Forza-Horizon-5-2027)
+- [Vector-Assetto-Corsa-2027](https://github.com/Vector-Gaming-2027/Vector-Assetto-Corsa-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
